@@ -253,7 +253,9 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "MPPT_sym_lib"
+    ]
   },
   "meta": {
     "filename": "MPPT_Coupon.kicad_pro",
@@ -429,13 +431,21 @@
         "uuid": "f074c186-9063-489e-8fb3-2e1b4af9d9ad"
       }
     ],
-    "used_designators": "",
+    "used_designators": "FB2-3,C1-4,C6-28,Y1-2,#PWR1-24,U1-2",
     "variants": []
   },
   "sheets": [
     [
       "f074c186-9063-489e-8fb3-2e1b4af9d9ad",
       "MPPT_Coupon"
+    ],
+    [
+      "26f5d3f8-e22b-4d1a-b4bd-ab983112c4eb",
+      "Compute"
+    ],
+    [
+      "c14556cf-ad1d-465b-9625-289f6b3677df",
+      "Housekeeping_Power"
     ]
   ],
   "text_variables": {},
